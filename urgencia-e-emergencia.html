@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b3f"><meta name="description" content="Medical Study Studio — plataforma de estudo médico por especialidades.">
+  <title>Urgência e Emergência | Medical Study Studio</title><link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <script defer src="workspace.js"></script>
+<script defer src="sync.js"></script><script defer src="i18n.js"></script></head>
+<body data-specialty="urgencia-e-emergencia">
+  <header class="topbar"><a class="brand" href="index.html" aria-label="Medical Study Studio início"><span class="brand-mark">✚</span><span>MEDICAL <b>STUDY STUDIO</b></span></a><nav class="top-links"><a href="index.html">Início</a><a href="pesquisa.html">Pesquisa global</a><a href="#about">Sobre</a></nav><button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button></header>
+  <main>
+    <section class="hero" id="home"><div class="hero-copy"><span class="eyebrow">YOUR MEDICAL LEARNING SPACE</span><h1>Estuda medicina.<br><em>Com método.</em></h1><p>Explora especialidades, compreende conceitos, testa o teu raciocínio clínico e acompanha a tua revisão — tudo num só lugar.</p><a class="primary-link" href="pesquisa.html">Explorar biblioteca <span>→</span></a></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="cross">✚</div><div class="art-label label-one">LEARN</div><div class="art-label label-two">REASON</div><div class="art-label label-three">RECALL</div></div></section>
+    <section class="stats" aria-label="Resumo da biblioteca"><div><strong id="topicCount">—</strong><span>temas iniciais</span></div><div><strong id="areaCount">—</strong><span>áreas médicas</span></div><div><strong id="savedCount">0</strong><span>temas guardados</span></div></section>
+    <section class="specialty-directory section" id="specialties"><div class="section-heading"><div><span class="eyebrow">MEDICAL SPECIALTIES</span><h2>Explora por especialidade</h2><p>Cada área tem a sua própria página, biblioteca e espaço para apontamentos pessoais.</p></div><span class="library-symbol">✚</span></div><div class="specialty-grid" id="specialtyGrid"></div></section>
+    <section class="library section" id="library"><div class="section-heading"><div><span class="eyebrow">THE LIBRARY</span><h2>Biblioteca médica</h2><p>Pesquisa por doença, sintoma, exame, fármaco ou especialidade.</p></div><span class="library-symbol">⌕</span></div>
+      <div class="search-panel"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Ex.: diabetes, dor torácica, anemia, ECG…" autocomplete="off"><kbd> / </kbd><button id="clearSearch" aria-label="Limpar pesquisa">×</button></label><div class="search-meta"><span id="resultCount" aria-live="polite">A carregar temas…</span><span>Pesquisa em títulos, descrições e palavras-chave</span></div></div>
+      <div class="filters"><label for="areaFilter">Especialidade</label><select id="areaFilter"><option value="all">Todas as áreas</option></select><label class="saved-filter"><input type="checkbox" id="savedOnly"> Apenas guardados</label></div>
+      <div class="area-chips" id="areaChips" aria-label="Atalhos de especialidades"></div>
+      <div class="topic-grid" id="topicGrid"></div><div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Não encontrámos esse tema</h3><p>Tenta outro termo ou seleciona “Todas as áreas”.</p></div>
+    </section>
+    <section class="method section" id="about"><div><span class="eyebrow">A STUDY METHOD</span><h2>Aprender em cinco passos</h2><p>Cada tema usa a mesma estrutura para passar da compreensão à aplicação clínica.</p></div><div class="method-grid"><article><span>01</span><h3>Understand</h3><p>Constrói uma base conceptual clara.</p></article><article><span>02</span><h3>Investigate</h3><p>Explora exames e dados relevantes.</p></article><article><span>03</span><h3>Decide</h3><p>Organiza o raciocínio e as decisões.</p></article><article><span>04</span><h3>Active Recall</h3><p>Recupera a informação sem consultar.</p></article><article><span>05</span><h3>Case MCQs</h3><p>Aplica o conhecimento em casos clínicos.</p></article></div></section>
+  </main>
+  <footer><span>✚ MEDICAL STUDY STUDIO</span><span>Ferramenta de estudo — não substitui orientação clínica.</span></footer>
+  <dialog id="topicDialog" class="topic-dialog"><div class="dialog-head"><div><span id="dialogArea" class="eyebrow"></span><h2 id="dialogTitle"></h2><p id="dialogSubtitle"></p></div><button id="closeDialog" class="close-button" aria-label="Fechar">×</button></div><div id="topicContent" class="topic-content"></div></dialog>
+</body></html>
